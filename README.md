@@ -1,6 +1,6 @@
-# Crypto Library and CLI for Geotab FW Challenge
+# Crypto Library and CLI
 
-A simple C cryptography library and command-line tool for encrypting and decrypting data using a custom stream cipher. Submission by Liam Hickey.
+A simple C cryptography library and command-line tool for encrypting and decrypting data using a custom stream cipher.
 
 ## Features
 - Shared C library (`libcrypt.so`) with a simple stream cipher API
