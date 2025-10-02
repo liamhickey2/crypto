@@ -216,6 +216,10 @@ int main(int argc, char *argv[])
             error_value = -EIO;
             goto cleanup;
         }
+        if (feof(input_buffer))
+        {
+            break;
+        }
     }
 
 cleanup:
