@@ -83,7 +83,7 @@ $(BUILD_DIR)/unity.o: $(UNITY_SRC)
 # Automatic verification target
 test: $(TEST_TARGET)
 	@echo "Running tests..."
-	@LD_LIBRARY_PATH=. ./$(TEST_TARGET)
+	./$(TEST_TARGET)
 
 # 'check' target: run unit tests and CLI integration tests
 check: test $(LIB_TARGET) $(APP_TARGET)
